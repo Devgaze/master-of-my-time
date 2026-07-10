@@ -5,9 +5,8 @@ Not productivity advice. More like user-defined time configuration.
 
 ## Contributing
 1. Fork the repo.
-2. Add one entry to MASTER-OF-MY-TIME.md.
-3. Open a PR.
-4. Entry format
+2. Copy one of existing ideas (eg. 001-Friday-Shutdown)
+3. Maintain entry format
 ```md
 # NNN — Title
 
@@ -23,6 +22,8 @@ Not productivity advice. More like user-defined time configuration.
 
 **Achievement unlocked:** `FunnyTitle`
 ```
+4. Open a PR
+
 
 ## Merge criteria
 
