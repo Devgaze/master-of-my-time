@@ -11,6 +11,8 @@
 * Deadlines still met
 * Availability communicated
 
-**Anti-pattern:** Disappear at 13:20 and call it “async.”
+**Anti-pattern:** 
+* Disappear at 13:20 and call it “async.”
+* Being offline while owning an active production incident.
 
 **Achievement unlocked:** `WeekendScheduler`
